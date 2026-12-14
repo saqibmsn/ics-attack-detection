@@ -1,0 +1,116 @@
+{
+  "runs_per_scenario": 20,
+  "watermark_std": 0.03,
+  "configs": {
+    "no watermark": {
+      "level_std_m": 0.0033,
+      "detectors": {
+        "Residual CUSUM": {
+          "false_alarm_runs": 0,
+          "scenarios": {
+            "sensor bias": {
+              "detection_rate": 1.0,
+              "median_delay_s": 0.2,
+              "alarms_before_attack": 0
+            },
+            "stealthy ramp": {
+              "detection_rate": 1.0,
+              "median_delay_s": 12.7,
+              "alarms_before_attack": 0
+            },
+            "actuator override": {
+              "detection_rate": 1.0,
+              "median_delay_s": 0.4,
+              "alarms_before_attack": 0
+            },
+            "replay + override": {
+              "detection_rate": 0.05,
+              "median_delay_s": 10.7,
+              "alarms_before_attack": 0
+            }
+          }
+        },
+        "Local Outlier Factor": {
+          "false_alarm_runs": 0,
+          "scenarios": {
+            "sensor bias": {
+              "detection_rate": 1.0,
+              "median_delay_s": 2.9,
+              "alarms_before_attack": 0
+            },
+            "stealthy ramp": {
+              "detection_rate": 1.0,
+              "median_delay_s": 24.9,
+              "alarms_before_attack": 0
+            },
+            "actuator override": {
+              "detection_rate": 1.0,
+              "median_delay_s": 3.9,
+              "alarms_before_attack": 0
+            },
+            "replay + override": {
+              "detection_rate": 0.0,
+              "median_delay_s": null,
+              "alarms_before_attack": 0
+            }
+          }
+        }
+      }
+    },
+    "watermark (std 0.03)": {
+      "level_std_m": 0.0058,
+      "detectors": {
+        "Residual CUSUM": {
+          "false_alarm_runs": 0,
+          "scenarios": {
+            "sensor bias": {
+              "detection_rate": 1.0,
+              "median_delay_s": 0.2,
+              "alarms_before_attack": 0
+            },
+            "stealthy ramp": {
+              "detection_rate": 1.0,
+              "median_delay_s": 13.7,
+              "alarms_before_attack": 0
+            },
+            "actuator override": {
+              "detection_rate": 1.0,
+              "median_delay_s": 0.4,
+              "alarms_before_attack": 0
+            },
+            "replay + override": {
+              "detection_rate": 1.0,
+              "median_delay_s": 2.7,
+              "alarms_before_attack": 0
+            }
+          }
+        },
+        "Local Outlier Factor": {
+          "false_alarm_runs": 0,
+          "scenarios": {
+            "sensor bias": {
+              "detection_rate": 1.0,
+              "median_delay_s": 2.9,
+              "alarms_before_attack": 0
+            },
+            "stealthy ramp": {
+              "detection_rate": 1.0,
+              "median_delay_s": 63.9,
+              "alarms_before_attack": 0
+            },
+            "actuator override": {
+              "detection_rate": 1.0,
+              "median_delay_s": 3.9,
+              "alarms_before_attack": 0
+            },
+            "replay + override": {
+              "detection_rate": 0.35,
+              "median_delay_s": 23.9,
+              "alarms_before_attack": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}
